@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Movie Ticket Booking</string>
+    <string name="rating_format">⭐ %s</string>
+    <string name="detail_info_format">⭐ %1$s  |  %2$s</string>
+    <string name="seats_format">Seats: %s</string>
+    <string name="price_format">$%.2f</string>
+</resources>

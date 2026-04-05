@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primaryColor">#121212</color>
+    <color name="primaryLightColor">#1e1e1e</color>
+    <color name="primaryDarkColor">#000000</color>
+    <color name="secondaryColor">#E50914</color>
+    <color name="secondaryLightColor">#ff5131</color>
+    <color name="secondaryDarkColor">#9a0007</color>
+    <color name="primaryTextColor">#ffffff</color>
+    <color name="secondaryTextColor">#b3b3b3</color>
+    <color name="available_seat">#444444</color>
+    <color name="selected_seat">#E50914</color>
+    <color name="booked_seat">#222222</color>
+</resources>
